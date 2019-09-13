@@ -7,7 +7,7 @@ After finishing college I've decided to improve my skills in basics needed for S
 
 I have realized that it is sometimes good to listen to courses and read books on topics that you think you already know very well, just to remember some things/concepts you maybe missed before, but could be very important. Also, to get a good base knowledge that then can be easily upgradeable.
 
-## If you don't believe me, believe Pareto
+### If you don't believe me, believe Pareto
 
 Pareto principle (80/20) - states that, for many events, roughly 80% of the effects come from 20% of the causes (Wikipedia). This is pretty popular principle, which has many interpretations.
 For example, Microsoft has noticed that by focusing on 20% of bugs, those more commonly reported by users, 80% of system crashes can be eliminated. This can also be applied on learning new skills, and it means one thing - understanding the basics is key. 
