@@ -20,7 +20,7 @@ Since this project serves only to practice Git knowledge, I will share some tips
 
 1. I think there are many advantages of doing Git-related work from **console**. If you are advanced console user and are satisfied with look and performance of your console, you can skip this step. For all of you that do not prefer to work with console, there is nice motivation in the following paragraph.
 
-_iterm2 _is good looking and easy to customize console that can be found on this URL - https://www.iterm2.com/features.html
+[iterm2](https://www.iterm2.com/features.html) is good looking and easy to customize console.
 _I was playing with settings because they seem pretty interesting, few hours went by without even realizing it, so I've decided to give it a shoot for this course, and I am so satisfied that I will continue to use it after many years of using regular console/cmd. It has some pretty cool features like transparent window hotkey, search, autocomplete, mouseless copy, paste history, 256 colors etc.._
 
 2. Name of this course is Git Essential Training, and it can be found on _Lynda _platform. It is nicely done course with a lot of practicing examples from real world problems. I have read some books about Git, and have been using it for couple of years, but I think this is enough for everyone to use Git regularly. Of course, few advanced things are not covered, but it is low possibility that you will need them in your projects as SWE. + there is always Google.
@@ -43,8 +43,7 @@ This course covers following **topics**:
 * Tools and Next Steps
 * Conclusion
 
-After going through a full course, you will have enough knowledge to solve this **practice**:
-https://github.com/Gazler/githug
+After going through a full course, you will have enough knowledge to solve this [**practice**](https://github.com/Gazler/githug).
 _Instructions can be found in project README file. There are 56 short tasks of most common usage of Git. It is important to do this without internet usage to get used to git-help command._
 
 After doing that, you are ready to work with Git in any company. For anyone interested in more **advanced Git topics**, I recommend book Pro Git by Scott Chacon and Ben Straub - 500 pages of excitement :)
