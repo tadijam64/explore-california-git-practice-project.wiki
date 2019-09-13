@@ -10,8 +10,10 @@ I have realized that it is sometimes good to listen to courses and read books on
 ### If you don't believe me, believe Pareto
 
 Pareto principle (80/20) - states that, for many events, roughly 80% of the effects come from 20% of the causes (Wikipedia). This is pretty popular principle, which has many interpretations.
+
 For example, Microsoft has noticed that by focusing on 20% of bugs, those more commonly reported by users, 80% of system crashes can be eliminated. This can also be applied on learning new skills, and it means one thing - understanding the basics is key. 
-As this has many interpretations, I like this one: 80% of some field can be learned by focusing on 20% of basics in that field. This is why I like to now and then go through basic things like the ones mentioned in previous paragraph.
+
+In the case of learning and development, it might be seen as 80% of learning results from 20% of the total time spent on an activity, or that 80% of a product is completed with just 20% of the work. The converse then is that the remaining 20% of an effort or desired results takes most of the time to accomplish.
 
 ***
 
