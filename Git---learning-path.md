@@ -5,7 +5,7 @@ Welcome to the explore-california-git-practice-project wiki!
 # Motive
 After finishing college I've decided to improve my skills in basics needed for SWE role, although I am already employed as one. Since I am going though algorithms, design patterns, best practices and doing a lot of reading, I think it can be useful to write down process of doing it so others can benefit from my experience as well.
 
-I have realized that it is sometimes good to listen to courses and read books on topics that you think you already know very well, just to remember some things/concepts you maybe missed before, but could be very important. Also, to get a good base knowledge that then can be easily upgradeable.
+I have realized that it is sometimes good to listen to courses and read books on topics that you think you already know very well, just to remember some things/concepts you maybe missed before, but could be very important. Also, to get a good base knowledge which is easily upgradeable.
 
 ### If you don't believe me, believe Pareto
 
