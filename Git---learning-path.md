@@ -9,21 +9,21 @@ I have realized that it is sometimes good to listen to courses and read books on
 
 ## If you don't believe me, believe Pareto
 
-Pareto's principle (80/20) - states that, for many events, roughly 80% of the effects come from 20% of the causes (Wikipedia). This is pretty popular principle, which has many interpretations.
+Pareto principle (80/20) - states that, for many events, roughly 80% of the effects come from 20% of the causes (Wikipedia). This is pretty popular principle, which has many interpretations.
 For example, Microsoft has noticed that by focusing on 20% of bugs, those more commonly reported by users, 80% of system crashes can be eliminated. This can also be applied on learning new skills, and it means one thing - understanding the basics is key. 
 As this has many interpretations, I like this one: 80% of a time should be invested in learning 20% of basic things. This is why I like to now and then go through basic things like the ones mentioned in previous paragraph.
 
 ***
 
 # How to learn Git
-Since this project serves only to practice git knowledge, I will share some tips&tricks that I've discovered practicing git lately.
+Since this project serves only to practice Git knowledge, I will share some tips&tricks that I've discovered practicing Git lately.
 
-1. I think there are many advantages of doing git-related work from **console**. If you are advanced console user and are satisfied with look and performance of your console, you can skip this step. For all of you that do not prefer to work with console, there is nice motivation in the following paragraph.
+1. I think there are many advantages of doing Git-related work from **console**. If you are advanced console user and are satisfied with look and performance of your console, you can skip this step. For all of you that do not prefer to work with console, there is nice motivation in the following paragraph.
 
 _iterm2 _is good looking and easy to customize console that can be found on this URL - https://www.iterm2.com/features.html
 _I was playing with settings because they seem pretty interesting, few hours went by without even realizing it, so I've decided to give it a shoot for this course, and I am so satisfied that I will continue to use it after many years of using regular console/cmd. It has some pretty cool features like transparent window hotkey, search, autocomplete, mouseless copy, paste history, 256 colors etc.._
 
-2. Name of this course is Git Essential Training, and it can be found on _Lynda _platform. It is nicely done course with a lot of practicing examples from real world problems. I have read some books about git, and have been using it for couple of years, but I think this is enough for everyone to use git regularly. Of course, few advanced things are not covered, but it is low possibility that you will need them in your projects as SWE. + there is always Google.
+2. Name of this course is Git Essential Training, and it can be found on _Lynda _platform. It is nicely done course with a lot of practicing examples from real world problems. I have read some books about Git, and have been using it for couple of years, but I think this is enough for everyone to use Git regularly. Of course, few advanced things are not covered, but it is low possibility that you will need them in your projects as SWE. + there is always Google.
 
 This course covers following **topics**:
 * Introduction
