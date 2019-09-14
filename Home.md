@@ -45,9 +45,9 @@ This course covers following **topics**:
 * Tools and Next Steps
 * Conclusion
 
-After going through a full course, you will have enough knowledge to solve this [**practice**](https://github.com/Gazler/githug).
+3. After going through a full course, you will have enough knowledge to solve this [**practice**](https://github.com/Gazler/githug).
 _Instructions can be found in project README file. There are 56 short tasks of most common usage of Git. It is important to do this without internet usage to get used to git-help command._
 
-After doing that, you are ready to work with Git in any company. For anyone interested in more **advanced Git topics**, I recommend this book to you:
+4. After doing everything above, you are ready to work with Git in any company. For anyone interested in more **advanced Git topics**, I recommend this book to you:
 Pro Git by Scott Chacon and Ben Straub - 500 pages of excitement :)
 
