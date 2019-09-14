@@ -28,22 +28,22 @@ _I was playing with settings because they seem pretty interesting, few hours wen
 2. Name of this course is Git Essential Training, and it can be found on _Lynda _platform. It is nicely done course with a lot of practicing examples from real world problems. I have read some books about Git, and have been using it for couple of years, but I think this is enough for everyone to use Git regularly. Of course, few advanced things are not covered, but it is low possibility that you will need them in your projects as SWE. + there is always Google.
 
 This course covers following **topics**:
-* Introduction
-* What is Git
-* Installing Git
-* Getting Started
-* Git Concepts and Architecture
-* Making Changes to Files
-* Using Git with a Real Project
-* Undoing Changes
-* Ignoring Files
-* Navigating the Commit Tree
-* Branching
-* Merging Branches
-* Stashing Changes
-* Remotes
-* Tools and Next Steps
-* Conclusion
+    * Introduction
+    * What is Git
+    * Installing Git
+    * Getting Started
+    * Git Concepts and Architecture
+    * Making Changes to Files
+    * Using Git with a Real Project
+    * Undoing Changes
+    * Ignoring Files
+    * Navigating the Commit Tree
+    * Branching
+    * Merging Branches
+    * Stashing Changes
+    * Remotes
+    * Tools and Next Steps
+    * Conclusion
 
 3. After going through a full course, you will have enough knowledge to solve this [**practice**](https://github.com/Gazler/githug).
 _Instructions can be found in project README file. There are 56 short tasks of most common usage of Git. It is important to do this without internet usage to get used to git-help command._
